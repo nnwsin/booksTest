@@ -23,7 +23,7 @@ public class BookMapper {
         book.setId(dto.getId()); // usually null for create
         book.setTitle(dto.getTitle());
         book.setAuthor(dto.getAuthor());
-        book.setGenre(dto.getGenre());
+        book.setGenre (dto.getGenre());
         book.setAvailableCopies(dto.getAvailableCopies() == null ? 0 : dto.getAvailableCopies());
         return book;
     }
